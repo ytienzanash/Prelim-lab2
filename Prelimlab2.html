@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prelim lab2</title>
+<style>
+:root{
+  --bg:light brown;--fg:brown;--card:khaki;
+}
+ 
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,sans-serif}
+div{box-sizing:border-box
+ 
+}
+ 
+/* Nav bar */
+.nav{
+  background:var(--fg);
+  display:flex;gap:8px;align-items:center;
+  padding:12px 24px;
+  position:sticky;top:0;
+}
+.nav a{
+  color:var(--card);text-decoration:none;font-weight:700;
+  padding:6px 14px;border-radius:999px;
+}
+.nav a:hover{background:var(--card);color:var(--fg)}
+ 
+.wrap{
+  max-width:720px;padding:24px
+}
+.big{
+  font:700 clamp(2rem,8vw,3.5rem)/1.1 Georgia,serif;margin:40px 0 12px
+}
+.head{
+  font:700 1.5rem Georgia,serif;margin:40px 0 12px;color:var(--accent)
+}
+.card{
+  background:var(--card);border-radius:12px;padding:8px 20px
+}
+.row{
+  display:flex;justify-content:space-between;gap:16px;padding:10px
+}
+.brand{
+  font-weight:700;color:var(--accent)
+}
+.small{
+  font-size:.85rem;opacity:.7;margin-top:40px
+}
+  .photo{
+  text-align: center;
+  border: green;
+  width: 300px;
+  length: 300px;
+
+    </style>
+</head>
+<body>
+  <div class="nav">
+    <a href="#top">Home</a>
+    <a href="#about">About</a>
+    <a href="#drinks">Drinks and hours</a>
+    <a href="#contact">Contact</a>
+  </div>
+<div class="wrap" id="top">
+  <div><span class="big">My Favorite Place</span></div>
+  <div class="big">Don mac</div>
+ 
+  <div class="head" id="about">About</div>
+  <div class="card">
+    <div class="row"><span>Don mac is a place located outside the University of Cabuyao, it's a cafe i usually go to with my friends because of the affordable price. It's famous for the affordable price while also having a high quality drink that you'll go back to from time to time.</span></div>
+  </div>
+ 
+  <div class="head" id="drinks">Drinks and hours</div>
+  <div class="card">
+    <div class="row"><span>Spanish latte</span><span>₱140</span></div>
+    <div class="row"><span>Macchiato</span><span>₱160</span></div>
+    <div class="row"><span>Fries</span><span>₱75</span></div>
+    <div class="row"><span>Monday to Friday</span><span>7 AM – 7 PM</span></div>
+    <div class="row"><span>Saturday and Sunday</span><span>8 AM – 5 PM</span></div>
+  </div>
+</div>
+  <img class="photo" src="H.png">
+  <div>Name: Nash D. Ytienza</div>
+  <div>Age:18</div>
+  <div>Year and section:1cs-A</div>
+  <div>academic year:2026-2027</div>
+  <div>Number:09941985784</div>
+  <div>email:ytienzanash0@gmail.com</div>
+  <div>Social:Ashy Atienza<div>
+  <button>submit</button><button>Reset</button>
+</body>
+</html>
+ 
